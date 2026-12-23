@@ -1,0 +1,10 @@
+stage_or_group,ingredient_lot_or_cup_group,out_time,in_time_or_discard_time,elapsed_min,earlier_out_min,cumulative_out_min,fridge_c,ambient_c_or_warm_condition,issue_action
+Shop to checked fridge,,,,,,,,,
+Setup,,,,,,,,,
+First staging,,,,,,,,,
+First sample,,,,,,,,,
+Group assembly,,,,,,,,,
+Group check,,,,,,,,,
+Method tests,,,,,,,,,
+Final staging,,,,,,,,,
+Final check,,,,,,,,,
